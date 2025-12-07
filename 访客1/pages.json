@@ -1,0 +1,68 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "访客系统",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/home/home",
+      "style": {
+        "navigationBarTitleText": "访客",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/apply/apply",
+      "style": {
+        "navigationBarTitleText": "访客申请",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register/register",
+      "style": {
+        "navigationBarTitleText": "访客信息登记",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/credential/credential",
+      "style": {
+        "navigationBarTitleText": "访客凭证",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/nfc-credential/nfc-credential",
+      "style": {
+        "navigationBarTitleText": "NFC凭证",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/nfc-record/nfc-record",
+      "style": {
+        "navigationBarTitleText": "NFC记录",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "访客系统",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#FFFFFF"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#48b1eb",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": []
+  }
+}
+
+

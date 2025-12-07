@@ -1,0 +1,39 @@
+# 依赖目录
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 构建输出
+unpackage/
+dist/
+build/
+*.zip
+
+# IDE 工具
+HBuilderX*/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.log
+*.cache
+pm2mhu9a94odjtpuf-*/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 配置文件（如果包含敏感信息）
+project.private.config.json
+

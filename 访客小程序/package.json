@@ -1,0 +1,19 @@
+{
+    "name": "visitor-miniprogram",
+    "version": "1.0.0",
+    "description": "访客管理系统小程序",
+    "main": "main.js",
+    "scripts": {
+        "dev:mp-weixin": "uni build --watch",
+        "build:mp-weixin": "uni build"
+    },
+    "dependencies": {
+        "vue": "^3.0.0"
+    },
+    "devDependencies": {
+        "@dcloudio/uni-cli-shared": "^3.0.0",
+        "@dcloudio/vite-plugin-uni": "^3.0.0",
+        "sass": "^1.69.0"
+    }
+}
+

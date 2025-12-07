@@ -1,0 +1,164 @@
+{
+    "easycom": {
+        "autoscan": true
+    },
+    "pages": [
+        {
+            "path": "pages/home/home",
+            "style": {
+                "navigationBarTitleText": "海汇港",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/visitor/index",
+            "style": {
+                "navigationBarTitleText": "访客首页",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/certificate",
+            "style": {
+                "navigationBarTitleText": "访客凭证",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/qrcode",
+            "style": {
+                "navigationBarTitleText": "二维码生成",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/nfc",
+            "style": {
+                "navigationBarTitleText": "NFC凭证",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/records",
+            "style": {
+                "navigationBarTitleText": "访客记录",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/records-detail",
+            "style": {
+                "navigationBarTitleText": "访客详情",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/nfc-records",
+            "style": {
+                "navigationBarTitleText": "NFC记录",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/notify",
+            "style": {
+                "navigationBarTitleText": "消息通知",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/approval",
+            "style": {
+                "navigationBarTitleText": "审批中",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/progress",
+            "style": {
+                "navigationBarTitleText": "审核进度",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/face-capture",
+            "style": {
+                "navigationBarTitleText": "人脸采集",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/visitor/reject-detail",
+            "style": {
+                "navigationBarTitleText": "审核结果",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/appointment/appointment",
+            "style": {
+                "navigationBarTitleText": "访客预约",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/agreement/agreement",
+            "style": {
+                "navigationBarTitleText": "用户协议",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/home/brand",
+            "style": {
+                "navigationBarTitleText": "品牌",
+                "navigationStyle": "default"
+            }
+        },
+        {
+            "path": "pages/home/mine",
+            "style": {
+                "navigationBarTitleText": "我的",
+                "navigationStyle": "default"
+            }
+        }
+    ],
+    "globalStyle": {
+        "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "访客小程序",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "backgroundColor": "#F5F5F5"
+    },
+    "tabBar": {
+        "color": "#999999",
+        "selectedColor": "#333333",
+        "borderStyle": "black",
+        "backgroundColor": "#ffffff",
+        "list": [
+            {
+                "pagePath": "pages/home/home",
+                "text": "首页",
+                "iconPath": "static/tabbar/home.png",
+                "selectedIconPath": "static/tabbar/home-active.png"
+            },
+            {
+                "pagePath": "pages/home/brand",
+                "text": "品牌",
+                "iconPath": "static/tabbar/brand.png",
+                "selectedIconPath": "static/tabbar/brand-active.png"
+            },
+            {
+                "pagePath": "pages/appointment/appointment",
+                "text": "访客预约",
+                "iconPath": "static/tabbar/appointment.png",
+                "selectedIconPath": "static/tabbar/appointment-active.png"
+            },
+            {
+                "pagePath": "pages/home/mine",
+                "text": "我的",
+                "iconPath": "static/tabbar/mine.png",
+                "selectedIconPath": "static/tabbar/mine-active.png"
+            }
+        ]
+    }
+}
